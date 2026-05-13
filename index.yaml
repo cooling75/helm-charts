@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  evcc-kubernetes:
+  - apiVersion: v2
+    appVersion: 0.306.3
+    created: "2026-05-13T23:13:23.792075669+02:00"
+    description: A Helm chart for Kubernetes
+    digest: 1977f2fb91fc0e67ee558242ed0f5a8d40d0339c84cf5a3b9e31470d2dd72a05
+    name: evcc-kubernetes
+    type: application
+    urls:
+    - https://cooling75.github.io/helm-charts/evcc-kubernetes-1.0.0.tgz
+    version: 1.0.0
+generated: "2026-05-13T23:13:23.791211315+02:00"
